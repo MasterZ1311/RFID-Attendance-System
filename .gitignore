@@ -1,0 +1,25 @@
+# Arduino/ESP32 build folders
+build/
+bin/
+*.elf
+*.bin
+*.hex
+
+# IDE files
+.vscode/
+.vscode/*.log
+.vscode/*.json
+! .vscode/launch.json
+! .vscode/tasks.json
+! .vscode/settings.json
+*.sublime-project
+*.sublime-workspace
+.idea/
+.vs/
+*.suo
+*.user
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
